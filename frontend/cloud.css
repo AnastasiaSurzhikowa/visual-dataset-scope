@@ -1,0 +1,19 @@
+/* Cloud account follows the two existing liquid-glass palettes. */
+.cloud-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;max-width:1100px;align-items:start}
+.cloud-layout .panel{min-width:0;margin:0;padding:30px;border-radius:26px}
+.cloud-layout .notice{line-height:1.6;overflow-wrap:anywhere;white-space:pre-wrap}
+.cloud-layout .field input{min-height:46px}
+.cloud-layout h2{margin:0 0 12px}
+.cloud-layout p{line-height:1.7;overflow-wrap:anywhere}
+.cloud-auth .tabs{margin-top:-6px}
+.cloud-auth .button[type=submit],.cloud-profile-actions .button{min-height:44px}
+.cloud-symbol{display:grid;place-items:center;width:76px;height:76px;border:1px solid var(--line);border-radius:24px;background:var(--tint);color:var(--accent);font-size:38px;margin-bottom:24px}
+.cloud-local-note{font-size:12px;color:var(--muted);margin:24px 0}
+.cloud-profile-heading{display:flex;align-items:center;gap:16px;margin-bottom:24px}
+.cloud-profile-heading h2{margin:0 0 4px}.cloud-profile-heading p{margin:0;font-size:13px;color:var(--muted)}
+.cloud-profile-avatar{display:grid;place-items:center;flex:none;width:60px;height:60px;border-radius:20px;border:1px solid var(--line);color:var(--accent);background:var(--tint);font-size:26px;font-weight:650}
+.cloud-profile-actions{display:flex;flex-wrap:wrap;gap:10px;border-top:1px solid var(--line);margin-top:24px;padding-top:24px}
+.cloud-retry{margin-top:16px}
+@media(max-width:900px){.cloud-layout{grid-template-columns:1fr}.cloud-layout .panel{padding:24px}}
+@media(max-width:520px){.cloud-layout .panel{padding:20px}.cloud-profile-actions .button{width:100%}.cloud-profile-heading{align-items:flex-start}}
+

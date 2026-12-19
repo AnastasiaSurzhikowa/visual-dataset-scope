@@ -1,0 +1,16 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.15.0+cpu
+torchvision==0.29.2+cpu
+numpy==2.5.4
+Pillow==13.0.0
+scikit-learn==1.9.1
+plotly==7.2.0
+fastapi
+uvicorn
+SQLAlchemy>=2.0,<3.0
+psycopg[binary]==3.3.9
+pydantic>=2.0,<3.0
+pydantic-settings>=2.0,<3.0
+alembic
+python-multipart>=0.0.20,<1.0

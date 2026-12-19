@@ -1,0 +1,32 @@
+# окружение Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# секреты и локальные настройки
+.env
+.env.*
+!.env.example
+
+# датасеты и результаты вычислений
+/data/
+/storage/
+/models/
+/outputs/
+
+# веса моделей
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# зависимости и сборка интерфейса
+node_modules/
+dist/
+
+# временные файлы
+*.log
+.DS_Store
+Thumbs.db
